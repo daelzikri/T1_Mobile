@@ -3,10 +3,6 @@
 // Kelas   : C
 // Tugas   : Tugas Bonus - Sistem toko online
 
-// ============================================================
-// SEALED CLASS - OrderStatus
-// Merepresentasikan semua kemungkinan status pesanan
-// ============================================================
 sealed class OrderStatus {//didefinisikan hanya di file ini saja
     object Pending    : OrderStatus()   // Pesanan baru dibuat
     object Processing : OrderStatus()   // Sedang diproses
@@ -24,10 +20,6 @@ sealed class OrderStatus {//didefinisikan hanya di file ini saja
     }
 }
 
-// ============================================================
-// SEALED CLASS - PaymentMethod
-// Merepresentasikan metode pembayaran yang tersedia
-// ============================================================
 sealed class PaymentMethod {
     object Cash                        : PaymentMethod()  // Tunai
     data class Transfer(val bank: String) : PaymentMethod()  // Transfer bank
@@ -380,4 +372,5 @@ fun main() {
     }
 
     println("\nProgram selesai.")
+
 }
